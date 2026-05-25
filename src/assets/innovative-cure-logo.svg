@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2100 520" role="img" aria-labelledby="title desc">
+  <title id="title">Innovative Cure</title>
+  <desc id="desc">Gold script Innovative Cure logo with Since 2010 text.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff6a3"/>
+      <stop offset="0.35" stop-color="#f4cc35"/>
+      <stop offset="0.7" stop-color="#b78320"/>
+      <stop offset="1" stop-color="#fff0a0"/>
+    </linearGradient>
+    <filter id="lift" x="-5%" y="-12%" width="110%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="3" flood-color="#1c1200" flood-opacity="0.72"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="1.5" flood-color="#fff4a6" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+  <rect width="2100" height="520" fill="none"/>
+  <text
+    x="78"
+    y="318"
+    fill="url(#gold)"
+    filter="url(#lift)"
+    font-family="Brush Script MT, Edwardian Script ITC, Lucida Handwriting, cursive"
+    font-size="190"
+    font-style="italic"
+    font-weight="700"
+    stroke="#5b3510"
+    stroke-width="2"
+  >
+    Innovative
+  </text>
+  <text
+    x="1320"
+    y="318"
+    fill="url(#gold)"
+    filter="url(#lift)"
+    font-family="Brush Script MT, Edwardian Script ITC, Lucida Handwriting, cursive"
+    font-size="190"
+    font-style="italic"
+    font-weight="700"
+    stroke="#5b3510"
+    stroke-width="2"
+  >
+    Cure
+  </text>
+  <text
+    x="1485"
+    y="158"
+    fill="url(#gold)"
+    filter="url(#lift)"
+    font-family="DM Sans, Arial, sans-serif"
+    font-size="46"
+    font-weight="800"
+    letter-spacing="5"
+    stroke="#5b3510"
+    stroke-width="1"
+  >
+    SINCE 2010
+  </text>
+</svg>
